@@ -1,0 +1,10 @@
+{
+  "order": {
+    "NOT_ENOUGH_STOCK": "No hay suficiente stock para los productos: {productCodes}",
+    "CREATED_SUCCESSFULLY": "Pedido creado con éxito",
+    "NOT_FOUND": "Pedido con ID {id} no encontrado"
+  },
+  "error": {
+    "INTERNAL_SERVER_ERROR": "Ocurrió un error inesperado. Por favor, inténtelo de nuevo más tarde."
+  }
+}
